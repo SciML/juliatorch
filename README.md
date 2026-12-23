@@ -1,6 +1,6 @@
 # JuliaTorch
 
-[![CI](https://github.com/SciML/juliatorch/workflows/CI/badge.svg)](https://github.com/SciML/juliatorch/actions)
+[![CI](https://github.com/SciML/juliatorch/actions/workflows/CI.yml/badge.svg)](https://github.com/SciML/juliatorch/actions)
 
 juliatorch lets you convert [Julia](https://julialang.org/) functions to
 [PyTorch `autograd.Function`s](https://pytorch.org/docs/stable/autograd.html), automatically
